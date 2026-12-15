@@ -1,16 +1,40 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
 
 /*This section is the flex/placement of interior containers*/
+.page-container {
+    padding-top: 0px;
+    padding-bottom: 0px;
+    padding-left: 200px;
+    padding-right: 200px;
+    margin: 0;
+}
 .logolink {
     display: flex;
     justify-content: space-between;
+    padding-top: 24px;
+    padding-bottom: 24px;
 }
 .text.links {
     display: flex;
     padding: 0px;
     margin: 0;
-
+    gap: 18px;
 }
+.introvolcano {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+.intro {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0px;
+    margin: 0;
+}
+
 /*This section is the styling of interior containers from top of page to bottom roughly*/
 body {
     font-family: Roboto;
@@ -34,7 +58,7 @@ body {
     color: #273446;
 }
 
-.intro {
+.introheader {
     font-size: 48px;
     color: #F9FAF8;
     font-weight: 900;
