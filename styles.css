@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+    font-family: Roboto;
+}
+
+.logo, .footer1 {
+    font-size: 24px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+.text, .footer, .copyright, button {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.subtext {
+    font-size: 18px;
+    color: #273446;
+}
+
+.intro {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+ul {
+    list-style-type: none;
+}
+a {
+    text-decoration: none;
+    color: #E5E7EB;
+}
+
+.quote {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.quoter {
+    font-size: 18px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+button, .footer {
+    background-color: #3882F6;
+}
+
+button {
+    font-weight: 600;
+}
+
+.header2 {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.section1, .section5 {
+    background-color: #1F2937;
+}
+
+.section3 {
+    background-color: #E5E7EB;
+}
