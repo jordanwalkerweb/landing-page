@@ -7,6 +7,7 @@
     padding-left: 200px;
     padding-right: 200px;
     margin: 0;
+    gap: 0px;
 }
 .logolink {
     display: flex;
@@ -26,6 +27,7 @@
     align-items: center;
     padding-top: 80px;
     padding-bottom: 80px;
+    gap: 40px;
 }
 .intro {
     display: flex;
@@ -33,6 +35,40 @@
     gap: 10px;
     padding: 0px;
     margin: 0;
+}
+.header2 {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 50px;
+}
+.images {
+    display: flex;
+    justify-content: center;
+    padding: 0px 0px 40px 0px;
+    margin: 0;
+    gap: 50px;
+}
+.pic, .subtext {
+    display: flex;
+    align-items: center;
+    max-width: 200px;
+}
+.pic {
+    display: flex;
+    border: 5px solid #3882F6;
+    border-radius: 10px;
+}
+.quotes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 155px 50px 155px 100px;
+}
+.quoter {
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 50px;
 }
 
 /*This section is the styling of interior containers from top of page to bottom roughly*/
@@ -56,6 +92,7 @@ body {
 .subtext {
     font-size: 18px;
     color: #273446;
+    text-align: center;
 }
 
 .introheader {
@@ -101,6 +138,10 @@ button {
 /*This section is largest exterior containers*/
 .section1, .section5 {
     background-color: #1F2937;
+}
+
+.section2, .section4 {
+    background-color: white;
 }
 
 .section3 {
