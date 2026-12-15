@@ -63,12 +63,53 @@
     display: flex;
     flex-direction: column;
     gap: 10px;
-    padding: 155px 50px 155px 100px;
+    padding: 150px 50px 150px 100px;
 }
 .quoter {
     display: flex;
     justify-content: flex-end;
     padding-right: 50px;
+}
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    border-radius: 10px;
+    gap: 40px;
+}
+.footertext {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.footer3 {
+    display: flex;
+    width: 150px;
+    border: 2px solid #E5E7EB;
+    padding: 5px 8px 5px 8px;
+    justify-content: center;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.button1 {
+    display: flex;
+    border: 2px solid #3882F6;
+    padding: 5px 8px 5px 8px;
+    justify-content: center;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.section4 {
+    padding: 60px 0px 60px 0px;
+}
+.copyright {
+    display: flex;
+    justify-content: center;
+    padding: 45px 0px 45px 0px;
+    margin: 0px;
 }
 
 /*This section is the styling of interior containers from top of page to bottom roughly*/
@@ -124,10 +165,6 @@ a {
 
 button, .footer {
     background-color: #3882F6;
-}
-
-button {
-    font-weight: 600;
 }
 
 .header2 {
